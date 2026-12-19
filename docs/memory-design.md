@@ -16,8 +16,8 @@
 | Technique | Where | Effect in the demo |
 |---|---|---|
 | **Filtering** | Retrieval: absolute vector floor (0.25) plus a relative cut-off (75% of the best vector or keyword score); recall score ≥ 0.30 | Weak matches are dropped before they reach the prompt; counts are reported per call |
-| **Duplicate removal** | Memory writes skip facts with cosine ≥ 0.85 to an existing fact; retrieval drops chunks with Jaccard > 0.8 to an already-kept chunk | 5 duplicate facts skipped across 3 sessions; **0 near-duplicate pairs** left in memory |
-| **Compaction** | More than 8 messages: older turns are summarised by the LLM into `summaries` and deleted, keeping the last 4 verbatim. A failed (empty) summary never deletes history | 8 messages, 3,256 chars → 921-char summary (about 72% smaller) |
+| **Duplicate removal** | Memory writes skip facts with cosine ≥ 0.85 to an existing fact; retrieval drops chunks with Jaccard > 0.8 to an already-kept chunk | Duplicate facts skipped at write time (see the demo log); **0 near-duplicate pairs** left in memory |
+| **Compaction** | More than 8 messages: older turns are summarised by the LLM into `summaries` and deleted, keeping the last 4 verbatim. A failed (empty) summary never deletes history | Session 1: 3,364 → 864 chars; session 2: 3,576 → 947 chars (about 74% smaller) |
 | **Budgeting** | ≤ 450 retrieved words and ≤ 4 chunks per search; working memory keeps only 4 tool results; prompt caching on the static system prompt | Prompt size stays flat as sessions accumulate |
 
 ## Privacy and quality notes

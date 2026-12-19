@@ -24,7 +24,7 @@ Atlas helps an employee through a **multi-session relocation and benefits task**
 | Retrieval hit@3 / MRR (15 labelled queries, hybrid) | **100% / 0.92** |
 | Long-term memory recall (8 key facts about the user) | **8/8**, with 0 near-duplicate memories |
 | Response consistency (same question, two fresh sessions) | **4/4 consistent, 8/8 correct** |
-| Compaction | 3,256 → 921 characters of history (about 72% smaller) |
+| Compaction | 3,364 → 864 and 3,576 → 947 characters of history (about 74% smaller) |
 | Continuity | Session 3 recalled the move date, family, plan choice and open tasks from earlier sessions |
 
 ## Run
