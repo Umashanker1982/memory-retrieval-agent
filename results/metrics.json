@@ -1,0 +1,124 @@
+{
+  "retrieval": {
+    "vector_only": {
+      "hit@1": 0.867,
+      "hit@3": 1.0,
+      "MRR": 0.933
+    },
+    "keyword_only": {
+      "hit@1": 0.8,
+      "hit@3": 0.867,
+      "MRR": 0.847
+    },
+    "hybrid_rrf": {
+      "hit@1": 0.867,
+      "hit@3": 1.0,
+      "MRR": 0.922
+    },
+    "n_queries": 15
+  },
+  "context_relevance": {
+    "chunks_judged": 25,
+    "precision": 0.44
+  },
+  "memory_quality": {
+    "facts_stored": 17,
+    "expected_facts_recalled": "8/8",
+    "recall": 1.0,
+    "near_duplicate_pairs(>=0.85)": 0,
+    "details": [
+      {
+        "expected": "Priya is relocating from Chicago to Austin",
+        "best_match": "User is Priya, relocating from the Chicago office to the Austin office with her husband and two children.",
+        "score": 0.789,
+        "match": 1
+      },
+      {
+        "expected": "moving with husband and two children",
+        "best_match": "User is moving with her husband and two children.",
+        "score": 0.649,
+        "match": 1
+      },
+      {
+        "expected": "start date February 1, 2027",
+        "best_match": "User's Austin start date is February 1, 2027.",
+        "score": 0.728,
+        "match": 1
+      },
+      {
+        "expected": "prefers short bullet-point answers",
+        "best_match": "User prefers short answers in bullet points.",
+        "score": 0.901,
+        "match": 1
+      },
+      {
+        "expected": "chose the HSA Saver medical plan",
+        "best_match": "User chose the HSA Saver medical plan for her family.",
+        "score": 0.843,
+        "match": 1
+      },
+      {
+        "expected": "needs daycare / dependent care",
+        "best_match": "User is still deciding whether to enroll in a Dependent Care FSA for daycare costs.",
+        "score": 0.555,
+        "match": 1
+      },
+      {
+        "expected": "needs in-network doctors in Texas",
+        "best_match": "User is relocating to Austin, and still needs to confirm their Austin doctors and pediatrician are in-network for HSA Saver.",
+        "score": 0.595,
+        "match": 1
+      },
+      {
+        "expected": "wants relocation tasks tracked",
+        "best_match": "User's relocation tasks still open include director approval, moving company booking, and temporary housing booking.",
+        "score": 0.642,
+        "match": 1
+      }
+    ]
+  },
+  "response_consistency": {
+    "questions": 4,
+    "consistent": 4,
+    "correct_answers": 8,
+    "of": 8,
+    "details": [
+      {
+        "q": "What is my relocation allowance?",
+        "truth": "$12,000",
+        "a_correct": true,
+        "b_correct": true,
+        "consistent": true,
+        "a": "- **Allowance:** $12,000 for employees moving with dependents [S1: relocation-policy.md \u203a Relocation allowance].\n- **Taxable:** Yes, it's taxable income.\n- **Payment:** First payroll after your start ",
+        "b": "- **Allowance:** $12,000 for employees moving with dependents [S1: relocation-policy.md \u203a Relocation allowance].\n- **Taxable:** Yes, it's taxable income [S1].\n- **Payment:** First payroll after your A"
+      },
+      {
+        "q": "Which medical plan did I choose?",
+        "truth": "HSA Saver",
+        "a_correct": true,
+        "b_correct": true,
+        "consistent": true,
+        "a": "- **Your plan:** HSA Saver family medical plan.\n- **Saved details:** $240/month, $3,000 family deductible.\n- **Unverified:** Those figures weren't checked against policy documents. Confirm them in the",
+        "b": "- **Your plan:** HSA Saver family medical plan (saved from an earlier session).\n- **Saved figures:** $240/month and a $3,000 family deductible. I haven't verified these against policy documents.\n- **C"
+      },
+      {
+        "q": "When do I start in Austin?",
+        "truth": "February 1, 2027",
+        "a_correct": true,
+        "b_correct": true,
+        "consistent": true,
+        "a": "- **Start date:** February 1, 2027 (from your saved notes, not a policy document).\n- **Next step:** Confirm the date with HR before booking moving or housing.\n- **Correction:** Earlier I cited handboo",
+        "b": "- **Start date:** February 1, 2027, per your saved notes.\n- **Source:** This is your own record, not a policy document. HR should confirm it before you book movers or housing."
+      },
+      {
+        "q": "How many extra moving days do I get?",
+        "truth": "2",
+        "a_correct": true,
+        "b_correct": true,
+        "consistent": true,
+        "a": "- **Extra moving days:** 2 additional paid moving days, to be used within 30 days of the move [S2].\n- **Eligibility:** Applies because you're relocating at the company's request [S2][S4].\n- **Timing:*",
+        "b": "- **Extra moving days:** 2 additional paid moving days, to be used within 30 days of the move [S2].\n- **Eligibility:** Applies because you're relocating at the company's request, over 50 miles [S4].\n-"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+anthropic>=0.80
+chromadb>=1.0
+numpy
+python-dotenv>=1.0
